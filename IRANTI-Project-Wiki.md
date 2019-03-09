@@ -1,1 +1,1 @@
-[Enclosures](Enclosures.md)
+[Enclosures](Enclosures)
